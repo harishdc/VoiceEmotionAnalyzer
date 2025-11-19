@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+matplotlib
+transformers
+torch
+openai-whisper
+python-multipart
